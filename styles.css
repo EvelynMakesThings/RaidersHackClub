@@ -1,0 +1,8 @@
+.hero {
+  text-align: center;
+}
+
+.hero > .hc-lead {
+  max-width: 640px;
+  margin: var(--hc-space-6) auto var(--hc-space-8)
+}
