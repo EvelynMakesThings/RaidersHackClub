@@ -7,19 +7,19 @@
     <script>(function(){try{var s=localStorage.getItem('hc-site-theme'),t=s==='dark'||s==='light'?s:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),r=document.documentElement;r.classList.toggle('dark',t==='dark');r.dataset.theme=t;r.style.colorScheme=t}catch(e){}})();</script>
     <script type="module" src="https://unpkg.com/@hackclub/theme/dist/hackclub.js"></script>
     <link rel="stylesheet" href="https://unpkg.com/@hackclub/theme/dist/hackclub.css" />
-    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="./styles.css">
   </head>
   <body>
     <hc-nav sticky>
-      <a href="/">Home</a>
-      <a href="/about/">About</a>
-      <hc-button slot="cta" size="sm" href="/join/">Join</hc-button>
+      <a href="./">Home</a>
+      <a href="./about/">About</a>
+      <hc-button slot="cta" size="sm" href="./join/">Join</hc-button>
       <hc-theme-toggle slot="end"></hc-theme-toggle>
     </hc-nav>
     <hc-section class="hero" tone="wash">
       <h1 class="hc-display"><hc-gradient-text>Raiders</hc-gradient-text> Hack Club</h1>
       <p class="hc-lead">A Hack Club located in Bolingbrook, Illinois. We run collaborative projects and work on YSWS projects when we can. <hc-gradient-text variant="rainbow">Home of the Raiders!</hc-gradient-text></p>
-      <hc-button arrow size="md" href="/about/">Learn more!</hc-button>
+      <hc-button arrow size="md" href="./about/">Learn more!</hc-button>
     </hc-section>
     <hc-section tone="default">
       <h2 class="hc-heading">What is a Hack Club?</h2>
@@ -49,9 +49,9 @@
       <p slot="legal">© 2026 Raiders Hack Club.<br>Raiders Hack Club is a project of <a href="https://the.hackfoundation.org/">The Hack Foundation</a>, a 501(c)(3) nonprofit (EIN: 81-2908499).</p>
       <div slot="social"></div>
       <hc-footer-column heading="Navigation">
-        <a href="/">Home</a>
-        <a href="/about/">About</a>
-        <a href="/join/">Join</a>
+        <a href="./">Home</a>
+        <a href="./about/">About</a>
+        <a href="./join/">Join</a>
       </hc-footer-column>
       <hc-footer-column heading="Resources">
         <a href="https://bhs.vvsd.org">Bolingbrook High School</a>
