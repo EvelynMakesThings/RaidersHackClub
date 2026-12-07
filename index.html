@@ -8,29 +8,41 @@
   </head>
   <body>
     <hc-nav sticky>
-      <a href="">About</a>
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
       <hc-button slot="cta" size="sm">Join</hc-button>
       <hc-theme-toggle slot="end"></hc-theme-toggle>
     </hc-nav>
     <hc-section class="hero" tone="wash">
       <h1 class="hc-display"><hc-gradient-text>Raiders</hc-gradient-text> Hack Club</h1>
       <p class="hc-lead">A Hack Club located in Bolingbrook, Illinois. We run collaborative projects and work on YSWS projects when we can. <hc-gradient-text variant="rainbow">Home of the Raiders!</hc-gradient-text></p>
-      <hc-button arrow size="md">Learn more!</hc-button>
+      <hc-button arrow size="md" href="/about/">Learn more!</hc-button>
     </hc-section>
     <hc-section tone="default">
       <h2 class="hc-heading">What is a Hack Club?</h2>
       <p class="hc-lead">Hack Club is a 501(3)(c) non-profit organization where teens make cool stuff!</p>
-      <div style="display: grid; gap: var(--hc-space-6); grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr))">
+      <div style="display: grid; gap: var(--hc-space-6); grid-template-columns: repeat(auto-fill, minmax(min(100%, 370px), 1fr))">
         <hc-card variant="raised" style="width: fit-content">
           <h3 class="card-title">YSWS Programs</h3>
           <p class="card-text">A YSWS, or "You Ship, We Ship!" program, is a program in which teens can track time programming and "ship" their projects, in exchange for rewards, ranging from stickers to entire laptops, and more, being shipped back. Prizes are funded by charity.</p>
         </hc-card>
         <hc-card variant="raised" style="width: fit-content">
           <h3 class="card-title">Club Programs</h3>
-          <p class="card-text">Hack Club offers extensive help to teens who wish to lead clubs. The Raiders Hack Club is one of such clubs! Such clubs are primarily student led, for teens, by teens.</p>
+          <p class="card-text">Hack Club offers extensive help to teens who wish to lead clubs. The Raiders Hack Club is one of such clubs! Such clubs are primarily student led, for teens, by teens. This club would not be possible without them!</p>
+        </hc-card>
+        <hc-card variant="raised" style="width: fit-content">
+          <h3 class="card-title">Fiscal Sponsorships</h3>
+          <p class="card-text">The Hack Foundation allows for teen run projects such as clubs, foss projects, and hackathons, to operate under their non-profit status, along side providing a coresponding website to manage the organization's money, accept donations, and more.</p>
         </hc-card>
       </div>
     </hc-section>
-    <hc-footer></hc-footer>
+    <hc-section tone="surface">
+      <h2 class="hc-heading">What makes the Raiders Hack Club <hc-gradient-text>unique</hc-gradient-text>?</h2>
+      <p class="hc-lead">Here at Raiders Hack Club, everyone who is a student of Bolingbrook High School is welcome, regardless of skill level. It does not matter if you have never touched a text editor, we will help you learn everything you need to know! And if you are already good? We provide a fun environment to relax and code, where you can get many perks, made possible by The Hack Foundation!</p>
+    </hc-section>
+    <hc-wave fill="var(--hc-black)" style="background: var(--hc-surface);"></hc-wave>
+    <hc-footer>
+      <p slot="about">Home of the <hc-gradient-text>Raiders!</hc-gradient-text></p>
+    </hc-footer>
   </body>
 </html>
